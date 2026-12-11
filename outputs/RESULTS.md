@@ -1,6 +1,6 @@
 # Headline results
 
-Under moderate rotation and high condition numbers at the same stopping tolerance, residual feedback reduces the iteration count by 5.75% and operator calls by 5.82% relative to fixed inertia. Benefits are consistent across dimensions and paired initializations. Relative to no inertia, the previously stated computational-cost improvement is approximately 10%-20%.
+Under moderate rotation and high diagonal ratios at the same stopping tolerance, residual feedback reduces the iteration count by 5.75% and operator calls by 5.82% relative to fixed inertia. Benefits are consistent across dimensions and paired initializations. Relative to no inertia, median iterations fell by 13.45% and median operator calls by 13.66% in the same cell.
 
 Figure 3 reports the iteration comparison and Figure 4 the operator-call comparison. Fixed inertia is indexed to 100, giving feedback indices of 94.25 and 94.18, respectively. The two ratios are recomputed from the archived per-run records, and the per-pair ratios with their dispersion appear in Panel B of the same two figures and in Table 2.
 

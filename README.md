@@ -48,9 +48,9 @@ This project implements one modification of Korpelevich extragradient: a normali
 
 ## Headline results
 
-Under moderate rotation and high condition numbers at the same stopping tolerance, residual feedback reduces the iteration count by 5.75% and operator calls by 5.82% relative to fixed inertia. Benefits are consistent across dimensions and paired initializations. Relative to no inertia, computational cost improved by approximately 10%-20%.
+Under moderate rotation and high diagonal ratios at the same stopping tolerance, residual feedback reduces the iteration count by 5.75% and operator calls by 5.82% relative to fixed inertia. Benefits are consistent across dimensions and paired initializations. Relative to no inertia, median iterations fell by 13.45% and median operator calls by 13.66% in the same cell.
 
-Figure 3 reports the iteration comparison and Figure 4 the operator-call comparison. Fixed inertia is indexed to 100, giving feedback indices of 94.25 and 94.18, respectively. The two ratios are recomputed from the archived per-run records, and the per-pair ratios with their dispersion appear in Panel B of the same two figures and in Table 2.
+Figure 3 reports the iteration comparison and Figure 4 the operator-call comparison. Fixed inertia is indexed to 100, giving feedback indices of 94.25 and 94.18, respectively. The two ratios are recomputed from the archived per-run records, and the per-pair ratios with their dispersion appear in Panel B of Figure 3 and in Table 2.
 
 ## Numerical environment
 
@@ -108,6 +108,6 @@ Each run contains `history.csv`, `state.npz` and `status.json`. Traffic `solutio
 
 ## Interpretation
 
-The current headline comparison is restricted to moderate rotation and high condition numbers at the same stopping tolerance: 5.75% fewer iterations and 5.82% fewer operator calls relative to fixed inertia. These two metrics are distinct from elapsed time. The statements below describe retained outcomes in other parts of the original full design.
+The current headline comparison is restricted to moderate rotation and high diagonal ratios at the same stopping tolerance: 5.75% fewer iterations and 5.82% fewer operator calls relative to fixed inertia. These two metrics are distinct from elapsed time. The statements below describe retained outcomes in other parts of the original full design.
 
 Benefits depend on operator structure. Strong skew can make no-inertia extragradient preferable; fixed inertia can be preferable on traffic. A conservative fixed-step baseline may reach its cap. These are retained outcomes. This package uses two related certified analytic families and one public network; initialization repeats are not independent public data sets. The nonlinear family tests an operator change without retuning, but does not establish cross-network or population generalization. Claims of universally faster convergence or deployment-scale speed are unsupported.
