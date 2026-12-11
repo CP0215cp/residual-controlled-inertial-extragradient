@@ -10,3 +10,4 @@ version: 1.0.0
 date-released: 2026-12-11
 repository-code: "https://github.com/CP0215cp/residual-controlled-inertial-extragradient"
 license: MIT
+doi: 10.5281/zenodo.25096140

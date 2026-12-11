@@ -1,5 +1,7 @@
 # Residual Controlled Inertial Extragradient Computation for Pseudomonotone Problems and Traffic Equilibrium
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25096140.svg)](https://doi.org/10.5281/zenodo.25096140)
+
 Source code, configuration files, archived run records, figures and tables for the manuscript of the same title.
 
 ## What this repository holds
