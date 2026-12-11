@@ -1,0 +1,6 @@
+{
+  "observed_at_utc": "2026-10-18T00:03:48.212981+00:00",
+  "processor_identifier": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "processor_architecture": "AMD64",
+  "scope": "Host environment identifiers observed during final verification on the measurement host; original runtime.json retained unchanged."
+}

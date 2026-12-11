@@ -1,0 +1,63 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.3.3",
+    "scipy": "1.17.1",
+    "osqp": "1.0.5",
+    "threadpoolctl": "3.7.0"
+  },
+  "fingerprint": "cc533847c51c61b0ec6edf0a97ba9b9bff892666e345b3ef7bc0abf2a27ce172",
+  "code_sha256": {
+    "solver.py": "c2be26da62235266d233cc6979f1adf6f1ef45f4c2d629c489f0077711c49df3",
+    "problems.py": "d163731661e50dd98661753d41b67f2d41b2ad97e3c2bfd7648b85e9a75680af",
+    "legacy_traffic.py": "8680f179675fcc72adbbf7a44fc6453574f13a79fe0e8067a223e2957530e09c",
+    "optimized_solver.py": "7e3cf4f203c4c0b2b376fd990ff5f6c26acefad229355120410a6235f95d55b3",
+    "optimized_problems.py": "3037a612e3799ae97bfda73ccc87a249f7a23c605b90528777f877c5212b5d54",
+    "run_optimized.py": "a178413499b5f3c8e6bc931848258bf68624a9d26a07901fc5792e2fcfeeeee0"
+  },
+  "data_sha256": {
+    "SiouxFalls_net.txt": "9fd9a88ac0a596108e4f97593e4ba5b8004fe8c29da44a0495682be8ce5b4792",
+    "SiouxFalls_node.txt": "1ea6faf483a90160f1778f1528edad01f23cdaa1097fe7ddb4c577e465d4f8c5",
+    "SiouxFalls_trips.txt": "56f9566857f3f66730fd5c4232258d7ee3ac2931a476526331afd062f4958de7"
+  },
+  "design": {
+    "suite": "synthetic",
+    "dimensions": [
+      10,
+      100,
+      1000
+    ],
+    "condition": 100.0,
+    "rotation": 10.0,
+    "seeds": [
+      2026
+    ],
+    "methods": [
+      "feedback",
+      "fixed_inertia",
+      "no_inertia"
+    ],
+    "demands": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "projection_tolerance": 1e-11,
+    "settings": {
+      "eta": 0.7,
+      "rho": 0.5,
+      "max_backtracks": 60,
+      "alpha_cap": 0.3,
+      "perturbation": 1.0,
+      "exponent": 1.1,
+      "feedback_gain": 0.02,
+      "max_iterations": 5,
+      "tolerance": 1e-06,
+      "gap_tolerance": 1e-06,
+      "reference_step": 1.0,
+      "initial_step": 1.0
+    }
+  },
+  "results_origin": "new_optimized_execution"
+}

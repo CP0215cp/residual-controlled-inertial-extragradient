@@ -1,0 +1,11 @@
+{
+  "design": "Supplementary operator-family validation declared after primary experiments; no parameter tuning",
+  "dimensions": [10, 100, 1000],
+  "conditions": [10, 100],
+  "rotations": [0, 10, 100],
+  "seeds": [4040, 4041, 4042, 4043, 4044],
+  "methods": ["feedback", "fixed_inertia", "no_inertia", "original_feedback", "tseng_fbf"],
+  "cubic_coefficient": 0.5,
+  "solution_shift": 0.2,
+  "settings_source": "config/frozen.json common and synthetic, without overrides"
+}

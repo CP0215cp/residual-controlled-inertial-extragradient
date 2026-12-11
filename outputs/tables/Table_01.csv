@@ -1,0 +1,28 @@
+﻿Item,Value,Definition
+Public network,Sioux Falls,Ben-Gurion University direct source
+Nodes,24,Verified from network header
+Directed links,76,Full arc-flow feasible set
+Positive OD pairs,528,Total original demand 360600
+Demand multipliers,0.5 1 1.5,Scenarios on ONE network
+Synthetic dimensions,10 100 1000,Generated analytic tests; not public data
+Diagonal condition numbers,10 100,Skew strength separate
+Skew strengths,0 10 100,Matched monotone controls use identical matrices
+Initialization seeds,2026 2027 2028 2029 2030,Paired across methods; pilot seed 101 excluded
+Sensitivity seed,9090,Excluded from main evaluation
+Analytic stop,1e-06,Normalized gradient mapping norm
+Traffic stop,1e-05,Gradient mapping divided by reference step
+Traffic gap stop,1e-06,Joint with residual and feasibility
+Projection absolute tolerance,1e-11,Stationarity and feasibility separately audited
+Projection relative tolerance,0,Absolute tolerance controls scale
+Traffic reference and search step,0.0005,Reference step held fixed
+Inertia upper bound,0.3,Same for feedback and fixed inertia
+Residual progress scale,0.02,Single core mechanism
+Summable displacement numerator,1.0,Exponent 1.1
+Line search coefficient,0.7,Reduction ratio 0.5
+Analytic iteration cap,6000,Capped runs retained
+Traffic iteration cap,5000,Capped runs retained
+Main synthetic runs,1080,Six methods including Tseng
+Main traffic runs,75,Five paired initializations per demand and method
+Validation passed,Passed,Independent recomputation from saved states
+Supplementary nonlinear runs,450,Shifted cubic family; original solver settings
+Supplementary seeds,4040 4041 4042 4043 4044,Declared after primary evaluation; no retuning

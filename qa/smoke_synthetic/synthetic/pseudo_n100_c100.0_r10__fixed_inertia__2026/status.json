@@ -1,0 +1,53 @@
+{
+  "problem": "pseudo_n100_c100.0_r10",
+  "method": "fixed_inertia",
+  "seed": 2026,
+  "termination": "iteration_cap",
+  "iterations": 5,
+  "residual": 3.5392629220021905,
+  "seconds": 0.001309400000536698,
+  "operator_calls": 56,
+  "projections": 56,
+  "projection_seconds": 0.0,
+  "backtracks": 41,
+  "max_primal": 0.0,
+  "max_dual": 0.0,
+  "max_complementarity": 0.0,
+  "solution_error": 3.1299479724038073,
+  "relative_gap": 0.0,
+  "balance_error": 0.0,
+  "nonnegative_error": 0.0,
+  "settings": {
+    "max_iterations": 5,
+    "tolerance": 1e-06,
+    "gap_tolerance": 1e-06,
+    "reference_step": 1.0,
+    "initial_step": 1.0,
+    "eta": 0.7,
+    "rho": 0.5,
+    "max_backtracks": 60,
+    "alpha_cap": 0.3,
+    "perturbation": 1.0,
+    "exponent": 1.1,
+    "feedback_gain": 0.02
+  },
+  "implementation": "evaluation_reuse_v1",
+  "reuse_enabled": true,
+  "counter_schema": "actual_executed_evaluations",
+  "reuse_counts": {
+    "extrapolation_operator": 1,
+    "monitoring_operator": 0,
+    "prediction_projection": 1
+  },
+  "suite": "synthetic",
+  "params": {
+    "n": 100,
+    "condition": 100.0,
+    "nonmonotone": true,
+    "rotation": 10.0
+  },
+  "fingerprint": "cc533847c51c61b0ec6edf0a97ba9b9bff892666e345b3ef7bc0abf2a27ce172",
+  "initial_sha256": "6234c851dc5a469155f7d99f7d9fc25962bef62f61e91041e0434cbc87583bba",
+  "started_unix": 1792345415.6645465,
+  "results_origin": "new_optimized_execution"
+}

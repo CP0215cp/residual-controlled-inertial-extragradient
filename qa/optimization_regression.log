@@ -1,0 +1,17 @@
+test_approximate_projections_are_never_reused (test_optimized_solver.OptimizedSolverRegression.test_approximate_projections_are_never_reused) ... ok
+test_converged_termination (test_optimized_solver.OptimizedSolverRegression.test_converged_termination) ... ok
+test_different_reference_step_does_not_reuse_wrong_projection (test_optimized_solver.OptimizedSolverRegression.test_different_reference_step_does_not_reuse_wrong_projection) ... ok
+test_disable_reuse_matches_reference_counts (test_optimized_solver.OptimizedSolverRegression.test_disable_reuse_matches_reference_counts) ... ok
+test_failed_line_search_retains_attempt_counts (test_optimized_solver.OptimizedSolverRegression.test_failed_line_search_retains_attempt_counts) ... ok
+test_invalid_configuration (test_optimized_solver.OptimizedSolverRegression.test_invalid_configuration) ... ok
+test_known_solution_stops_without_an_update (test_optimized_solver.OptimizedSolverRegression.test_known_solution_stops_without_an_update) ... ok
+test_paired_dimensions_and_all_ablations (test_optimized_solver.OptimizedSolverRegression.test_paired_dimensions_and_all_ablations) ... ok
+test_saved_outputs_match_returned_counters (test_optimized_solver.OptimizedSolverRegression.test_saved_outputs_match_returned_counters) ... ok
+test_shifted_nonlinear_and_rotation_controls (test_optimized_solver.OptimizedSolverRegression.test_shifted_nonlinear_and_rotation_controls) ... ok
+test_actual_paper_problem_and_optimized_adapter (test_optimized_solver.OriginalProblemIntegration.test_actual_paper_problem_and_optimized_adapter) ... ok
+test_real_traffic_costs_monitoring_and_projection (test_optimized_solver.OriginalProblemIntegration.test_real_traffic_costs_monitoring_and_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 7.305s
+
+OK

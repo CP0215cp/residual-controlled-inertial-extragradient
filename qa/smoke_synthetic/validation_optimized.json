@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "runs": 9,
+  "expected_runs": 9,
+  "complete_design": true,
+  "paired_initializations": true,
+  "checks": [
+    {
+      "run": "synthetic\\pseudo_n1000_c100.0_r10__feedback__2026",
+      "passed": true,
+      "residual_recomputed": 3.0569870853179024
+    },
+    {
+      "run": "synthetic\\pseudo_n1000_c100.0_r10__fixed_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 3.107817107058498
+    },
+    {
+      "run": "synthetic\\pseudo_n1000_c100.0_r10__no_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 3.0569870853179024
+    },
+    {
+      "run": "synthetic\\pseudo_n100_c100.0_r10__feedback__2026",
+      "passed": true,
+      "residual_recomputed": 3.406163091431684
+    },
+    {
+      "run": "synthetic\\pseudo_n100_c100.0_r10__fixed_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 3.5392629220021905
+    },
+    {
+      "run": "synthetic\\pseudo_n100_c100.0_r10__no_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 3.406163091431684
+    },
+    {
+      "run": "synthetic\\pseudo_n10_c100.0_r10__feedback__2026",
+      "passed": true,
+      "residual_recomputed": 3.741536306415152
+    },
+    {
+      "run": "synthetic\\pseudo_n10_c100.0_r10__fixed_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 3.5734511471049224
+    },
+    {
+      "run": "synthetic\\pseudo_n10_c100.0_r10__no_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 3.741536306415152
+    }
+  ],
+  "result_scope": "optimized implementation checks, not publication results"
+}

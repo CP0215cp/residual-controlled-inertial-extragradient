@@ -1,0 +1,51 @@
+{
+  "problem": "SiouxFalls_d1.5",
+  "method": "feedback",
+  "seed": 2026,
+  "termination": "iteration_cap",
+  "iterations": 2,
+  "residual": 458.3266866970945,
+  "seconds": 0.17239859999972396,
+  "operator_calls": 23,
+  "projections": 24,
+  "projection_seconds": 0.16925669999909587,
+  "backtracks": 17,
+  "max_primal": 4.284179202523871e-12,
+  "max_dual": 9.287294024107329e-12,
+  "max_complementarity": 1.528484294939082e-12,
+  "solution_error": NaN,
+  "relative_gap": 0.9672390701792075,
+  "balance_error": 1.3877787807814457e-17,
+  "nonnegative_error": 1.3842408680511483e-23,
+  "settings": {
+    "max_iterations": 2,
+    "tolerance": 1e-05,
+    "gap_tolerance": 1e-06,
+    "reference_step": 0.0005,
+    "initial_step": 0.0005,
+    "eta": 0.7,
+    "rho": 0.5,
+    "max_backtracks": 60,
+    "alpha_cap": 0.3,
+    "perturbation": 1.0,
+    "exponent": 1.1,
+    "feedback_gain": 0.02
+  },
+  "implementation": "evaluation_reuse_v1",
+  "reuse_enabled": true,
+  "counter_schema": "actual_executed_evaluations",
+  "reuse_counts": {
+    "extrapolation_operator": 1,
+    "monitoring_operator": 3,
+    "prediction_projection": 0
+  },
+  "suite": "traffic",
+  "params": {
+    "multiplier": 1.5,
+    "projection_tol": 1e-11
+  },
+  "fingerprint": "ede705afb9d31273a89e6281d4c43d5bba2c85d1de67111a2a1bd6899bf842f5",
+  "initial_sha256": "74a443668ea1c9376b185bad662f834b67d3c1703941aacc8776bbf9de8ef69a",
+  "started_unix": 1792345407.788745,
+  "results_origin": "new_optimized_execution"
+}

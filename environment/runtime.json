@@ -1,0 +1,43 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "",
+  "processor": "",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.1",
+    "osqp": "1.0.5",
+    "threadpoolctl": "3.7.0"
+  },
+  "thread_pools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\\u684c\u9762\\28\\\u91c7\u7528Deep Unfolding\u7684\u5927\u89c4\u6a21MIMO\u4fe1\u53f7\u68c0\u6d4b\u65b9\u6cd5\\Project\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\\u684c\u9762\\28\\\u91c7\u7528Deep Unfolding\u7684\u5927\u89c4\u6a21MIMO\u4fe1\u53f7\u68c0\u6d4b\u65b9\u6cd5\\Project\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+      "version": "0.3.28",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "fingerprint": "53573ed63669afcc3669d9a3e62ab9338ac8bc0c7f2dac9aef169382f64e7a7b",
+  "code_hash": "0e92225bf0b0ed3ebe2b290ccba0a10047657617bb03b740e36a5fed15f62d32",
+  "data_sha256": {
+    "SiouxFalls_net.txt": "9fd9a88ac0a596108e4f97593e4ba5b8004fe8c29da44a0495682be8ce5b4792",
+    "SiouxFalls_node.txt": "1ea6faf483a90160f1778f1528edad01f23cdaa1097fe7ddb4c577e465d4f8c5",
+    "SiouxFalls_trips.txt": "56f9566857f3f66730fd5c4232258d7ee3ac2931a476526331afd062f4958de7"
+  }
+}

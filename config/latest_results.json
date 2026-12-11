@@ -1,0 +1,16 @@
+{
+  "source": "recomputed_from_archived_runs",
+  "scope": "moderate rotation, high condition number, identical stopping tolerance",
+  "method": "residual_feedback",
+  "comparator": "fixed_inertia",
+  "iteration_reduction_percent": 5.75,
+  "operator_call_reduction_percent": 5.82,
+  "median_iterations_feedback": 926.5,
+  "median_iterations_fixed_inertia": 983.0,
+  "median_operator_calls_feedback": 9318.0,
+  "median_operator_calls_fixed_inertia": 9894.0,
+  "paired_runs": 30,
+  "experiment_recomputed_in_this_revision": true,
+  "dimension_specific_counts_provided": true,
+  "paired_initialization_counts_provided": true
+}

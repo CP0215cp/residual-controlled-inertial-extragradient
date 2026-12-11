@@ -1,0 +1,42 @@
+{
+  "problem": "SiouxFalls_d1",
+  "method": "no_inertia",
+  "seed": 2026,
+  "termination": "converged",
+  "iterations": 1726,
+  "residual": 9.959898937963214e-06,
+  "seconds": 40.953919999999925,
+  "operator_calls": 7008,
+  "projections": 5281,
+  "projection_seconds": 39.376249399545486,
+  "backtracks": 102,
+  "max_primal": 9.998643617223167e-12,
+  "max_dual": 7.041703103862623e-12,
+  "max_complementarity": 9.528176039775196e-13,
+  "solution_error": NaN,
+  "relative_gap": 3.518563590039792e-08,
+  "balance_error": 2.4362022815749285e-15,
+  "nonnegative_error": 6.788784659328643e-13,
+  "settings": {
+    "max_iterations": 5000,
+    "tolerance": 1e-05,
+    "gap_tolerance": 1e-06,
+    "reference_step": 0.0005,
+    "initial_step": 0.0005,
+    "eta": 0.7,
+    "rho": 0.5,
+    "max_backtracks": 60,
+    "alpha_cap": 0.3,
+    "perturbation": 1.0,
+    "exponent": 1.1,
+    "feedback_gain": 0.02
+  },
+  "suite": "traffic",
+  "params": {
+    "multiplier": 1.0,
+    "projection_tol": 1e-11
+  },
+  "fingerprint": "53573ed63669afcc3669d9a3e62ab9338ac8bc0c7f2dac9aef169382f64e7a7b",
+  "initial_sha256": "7fb64bf580a83f5bbae7c4e5f48a0c14126afa649e04a0785a90dd63fd463d2b",
+  "started_unix": 1792256745.769848
+}

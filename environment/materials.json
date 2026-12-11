@@ -1,0 +1,62 @@
+[
+  [
+    "Name",
+    "Company",
+    "Catalog Number",
+    "Comments"
+  ],
+  [
+    "Matplotlib",
+    "Matplotlib development team",
+    "3.10.1",
+    "Measured figure generation; https://matplotlib.org/"
+  ],
+  [
+    "NumPy",
+    "NumPy developers",
+    "2.2.6",
+    "Double precision arrays; https://numpy.org/"
+  ],
+  [
+    "Operating system",
+    "Microsoft",
+    "Windows 11 build 26200",
+    "Actual measurement platform AMD64; CPU AMD Family 23 Model 96 Stepping 1. No GPU used."
+  ],
+  [
+    "OSQP",
+    "OSQP developers",
+    "1.0.5",
+    "Quadratic projection; https://osqp.org/"
+  ],
+  [
+    "pandas",
+    "pandas development team",
+    "2.2.3",
+    "Measured CSV aggregation; https://pandas.pydata.org/"
+  ],
+  [
+    "Python",
+    "Python Software Foundation",
+    "3.12.10",
+    "Numerical execution runtime; https://www.python.org/"
+  ],
+  [
+    "SciPy",
+    "SciPy developers",
+    "1.15.3",
+    "Sparse matrices and shortest paths; https://scipy.org/"
+  ],
+  [
+    "Sioux Falls network",
+    "Ben-Gurion University transportation network test problems",
+    "SiouxFalls",
+    "24 nodes, 76 links, 528 positive OD pairs; https://tzin.bgu.ac.il/~bargera/tntp/"
+  ],
+  [
+    "threadpoolctl",
+    "threadpoolctl developers",
+    "3.7.0",
+    "Numerical thread limit fixed to one; https://pypi.org/project/threadpoolctl/"
+  ]
+]

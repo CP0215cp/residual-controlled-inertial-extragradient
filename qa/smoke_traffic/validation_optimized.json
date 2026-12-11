@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "runs": 9,
+  "expected_runs": 9,
+  "complete_design": true,
+  "paired_initializations": true,
+  "checks": [
+    {
+      "run": "traffic\\SiouxFalls_d0.5__feedback__2026",
+      "passed": true,
+      "residual_recomputed": 29.165592437609288
+    },
+    {
+      "run": "traffic\\SiouxFalls_d0.5__fixed_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 29.165592437609288
+    },
+    {
+      "run": "traffic\\SiouxFalls_d0.5__no_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 30.303914824012256
+    },
+    {
+      "run": "traffic\\SiouxFalls_d1.5__feedback__2026",
+      "passed": true,
+      "residual_recomputed": 458.3266866973438
+    },
+    {
+      "run": "traffic\\SiouxFalls_d1.5__fixed_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 458.01316197260263
+    },
+    {
+      "run": "traffic\\SiouxFalls_d1.5__no_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 461.1692728979799
+    },
+    {
+      "run": "traffic\\SiouxFalls_d1__feedback__2026",
+      "passed": true,
+      "residual_recomputed": 198.78066620932282
+    },
+    {
+      "run": "traffic\\SiouxFalls_d1__fixed_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 198.78066620932282
+    },
+    {
+      "run": "traffic\\SiouxFalls_d1__no_inertia__2026",
+      "passed": true,
+      "residual_recomputed": 201.52588319113738
+    }
+  ],
+  "result_scope": "optimized implementation checks, not publication results"
+}

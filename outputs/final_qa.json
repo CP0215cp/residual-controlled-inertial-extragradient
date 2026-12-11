@@ -1,0 +1,108 @@
+{
+  "checked_at_utc": "2026-10-18T03:25:04.559826+00:00",
+  "manuscript_visual_inspection": {
+    "Manuscript_EN.docx": {
+      "pages": 10,
+      "pages_checked": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "passed": true
+    },
+    "Manuscript_中文核对稿.docx": {
+      "pages": 9,
+      "pages_checked": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passed": true
+    }
+  },
+  "visual_method": "Read-only Microsoft Word PDF export, page rasterization and inspection. The bundled LibreOffice renderer was unavailable; Word export was used without saving source documents.",
+  "final_figures_visually_checked": [
+    "Figure_01.pdf",
+    "Figure_02.pdf",
+    "Figure_03.pdf",
+    "Figure_04.pdf",
+    "Figure_05.pdf",
+    "Figure_06.pdf",
+    "Figure_07.pdf",
+    "Figure_08.pdf"
+  ],
+  "final_workbooks_visually_checked": [
+    "Table_01.xlsx",
+    "Table_02.xlsx",
+    "Table_03.xlsx",
+    "Table_04.xlsx",
+    "Table_of_Materials.xlsx"
+  ],
+  "portable_workbook_comparison": {
+    "workbooks": 5,
+    "source_cells": 1440,
+    "matched": true
+  },
+  "original_submission": {
+    "zip_sha256": "3f15ccb16b1f69c14d6dc141981640ac9d565fbdafcc95742e464cf445353cc6",
+    "checksum_file_matched": true,
+    "directory_members_matched": 80,
+    "missing_members": 0,
+    "different_members": 0
+  },
+  "author_metadata": "Highlighted actual-author fields require completion before submission.",
+  "passed": true,
+  "manuscript_sha256": {
+    "Manuscript_EN.docx": "964799eb46473af1be376fcae532969f70dda19b0a56bd94166b48b88a071290",
+    "Manuscript_中文核对稿.docx": "dcfcfce65151c24a1a8b3f8a3506db2ef2c680372682f189397b9b223596eb55"
+  },
+  "figure1_replacement": {
+    "source_filename": "图1.png",
+    "source_sha256": "a18edf8c24d68d13c3f67fe0173b2bcb272687e5ed63b6e8725e821fa1e48bc6",
+    "source_pixels": [
+      1381,
+      688
+    ],
+    "pdf_pixels_identical_after_pdf_orientation": true,
+    "current_png_copies_identical": true,
+    "numerical_files_unchanged": 4965,
+    "schematic": true,
+    "manuscript_captions_and_citations_updated": true
+  },
+  "latest_revision": {
+    "source": "recomputed_from_archived_runs",
+    "figures_2_3_updated": true,
+    "figures_2_3_visual_review": "passed",
+    "manuscript_text_and_structure": "passed",
+    "manuscript_render_review": "unavailable_in_current_environment",
+    "previous_visual_qa_applies_to_original_manuscripts": true,
+    "experiment_recomputed": true
+  },
+  "optimized_code_revision": {
+    "regression_test_methods": 12,
+    "regression_passed": true,
+    "short_synthetic_runs": 9,
+    "short_traffic_runs": 9,
+    "independent_counter_validation": true,
+    "runner_guards": true,
+    "original_experiment_records_preserved": true,
+    "manuscript_main_filename": "Manuscript_JoVE.docx",
+    "publication_results_recomputed": false,
+    "full_original_coverage_passed": true,
+    "publication_workbook_cells_checked": 1440,
+    "optimized_powershell_entry_syntax": "passed"
+  }
+}

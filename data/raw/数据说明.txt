@@ -1,0 +1,19 @@
+Sioux Falls 静态交通网络均衡公开基准数据
+来源机构：以色列本古里安大学，Hillel Bar-Gera 维护的 Transportation Network Test Problems 原站
+原始发布页：https://tzin.bgu.ac.il/~bargera/tntp/
+下载来源：大学原站直接下载，未通过 GitHub 获取。
+下载时间：
+2026-10-17 15:28:26 +08:00
+
+SiouxFalls_net.zip 与 SiouxFalls_net.txt：网络拓扑、路段容量、自由流时间和成本函数参数。
+SiouxFalls_trips.zip 与 SiouxFalls_trips.txt：起讫点出行需求。
+SiouxFalls_node.zip 与 SiouxFalls_node.txt：节点坐标。
+
+数据规模：24个节点，76条有向路段，24个交通分区，576条OD需求记录，其中528条需求为正。
+研究用途：交通用户均衡变分不等式的应用数值验证。标准成本算子满足单调性，因此满足伪单调性；该数据不单独验证伪单调但非单调情形。
+使用条件：原站规定数据限学术研究使用，并要求在依赖本数据的论文中注明数据来源。
+
+原始下载链接：
+https://tzin.bgu.ac.il/~bargera/tntp/SiouxFalls/SiouxFalls_net.zip
+https://tzin.bgu.ac.il/~bargera/tntp/SiouxFalls/SiouxFalls_trips.zip
+https://tzin.bgu.ac.il/~bargera/tntp/SiouxFalls/SiouxFalls_node.zip

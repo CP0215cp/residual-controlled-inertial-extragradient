@@ -1,0 +1,21 @@
+{
+  "numerical_records": 1644,
+  "workbooks": {
+    "workbooks": 5,
+    "source_cells_checked": 1440
+  },
+  "figures": 8,
+  "documents": [
+    {
+      "name": "Manuscript_JoVE.docx",
+      "equations": 11,
+      "native_subscripts": 54
+    },
+    {
+      "name": "\u4f2a\u5355\u8c03\u53d8\u5206\u4e0d\u7b49\u5f0f\u6b8b\u5dee\u63a7\u5236\u60ef\u6027\u5916\u68af\u5ea6\u7b97\u6cd5\u7684\u5b9e\u73b0\u4e0e\u6570\u503c\u9a8c\u8bc1/\u4f2a\u5355\u8c03\u53d8\u5206\u4e0d\u7b49\u5f0f\u6b8b\u5dee\u63a7\u5236\u60ef\u6027\u5916\u68af\u5ea6\u7b97\u6cd5\u7684\u5b9e\u73b0\u4e0e\u6570\u503c\u9a8c\u8bc1.docx",
+      "equations": 11,
+      "native_subscripts": 54
+    }
+  ],
+  "passed": true
+}

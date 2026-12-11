@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or the archived records, cite the article and the archived release."
+title: "Residual Controlled Inertial Extragradient Computation for Pseudomonotone Problems and Traffic Equilibrium"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Lixin
+    affiliation: "Mathematics and Physics Teaching Department, Chongqing College of Mobile Communication, Chongqing 401520, China"
+version: 1.0.0
+date-released: 2026-12-11
+repository-code: "https://github.com/CP0215cp/residual-controlled-inertial-extragradient"
