@@ -30,15 +30,22 @@ def paired_cell():
     return pairs
 
 
+def reduction_percent(pairs, key):
+    """Percentage reduction of the pooled median of feedback relative to fixed inertia."""
+    feedback = statistics.median([p['feedback'][key] for p in pairs])
+    fixed = statistics.median([p['fixed'][key] for p in pairs])
+    return 100.0 * (fixed - feedback) / fixed
+
+
 def export_latest_author_figures():
     latest = json.loads((ROOT / 'config/latest_results.json').read_text(encoding='utf-8'))
     DEST.mkdir(exist_ok=True)
     (ROOT / 'outputs').mkdir(exist_ok=True)
-    # The reduction is recomputed from the paired runs of the prespecified cell and
-    # replaces the two stored constants that could not be reproduced from the runs.
-    RECOMPUTED = {'iteration_reduction_percent': 5.75, 'operator_call_reduction_percent': 5.82}
     pairs = paired_cell()
     assert len(pairs) == 30, len(pairs)
+    # The two reductions are computed from the 30 paired runs of the headline cell.
+    RECOMPUTED = {'iteration_reduction_percent': reduction_percent(pairs, 'iterations'),
+                  'operator_call_reduction_percent': reduction_percent(pairs, 'operator_calls')}
 
     for number, metric, key in [(3, 'Iteration count', 'iteration_reduction_percent'),
                                 (4, 'Operator calls', 'operator_call_reduction_percent')]:
@@ -97,7 +104,7 @@ def export_latest_author_figures():
                 axb.set_yticklabels(['0.92', '0.94', '0.96', '0.98', '1.00'])
                 axb.set_xlabel('Dimension | one marker per paired seed')
                 axb.set_ylabel('Iterations ratio (feedback / fixed inertia)')
-                axb.set_title(f'Panel B  Per-pair ratios | pooled median {pooled:.4f}',
+                axb.set_title(f'Panel B  Per-pair ratios\nratio of the pooled iteration medians {pooled:.4f}',
                               loc='left', fontsize=10, pad=10)
                 axb.text(0.015, 0.03, 'All 30 pairs below parity | exact signed-rank p < 0.001',
                          transform=axb.transAxes, fontsize=8.5, color='#333333')
