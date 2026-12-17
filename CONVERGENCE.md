@@ -32,7 +32,7 @@ On C=[-1,1]^d, let D=diag(logspace(0,log10(q),d)), q>=1. Let S consist of two-by
 
 At u=(0.5,0,...,0), v=(0.51,0,...,0), <F(v)-F(u),v-u>=(0.51[2+sin(3.06)]-0.5[2+sin(3)])0.01<0. Therefore F is not monotone, independently of q or omega. The unique VI solution is zero: F(0)=0, while testing the VI at y=0 yields -a(x)x^T D x<0 for x!=0. For the matched monotone controls, set a(x)=1 without changing D, S or C.
 
-A conservative Lipschitz bound on the box is L=3(q+omega)+6(||diag(D)||_2+omega sqrt(d)) for F, and L=q+omega for G. It follows from ||M||<=q+omega, ||Mx||<=||diag(D)||_2+omega sqrt(d), and ||grad a||<=6. The fixed-step EG baseline uses mu/L. Its conservative bound may make it slow; this is a limitation of that baseline and is reported alongside the line-search EG baseline.
+A conservative Lipschitz bound on the box is L=3(q+omega)+6(||diag(D)||_2+omega sqrt(d)) for F, and L=q+omega for G. It follows from ||M||<=q+omega, ||Mx||<=||diag(D)||_2+omega sqrt(d), and ||grad a||<=6. The fixed-step EG baseline uses mu/L. The fixed-step method evaluates the operator only at feasible points, so the bound on the box certifies its trial step. Its conservative bound may make it slow; this is a limitation of that baseline and is reported alongside the line-search EG baseline.
 
 ## Supplementary nonlinear operator family
 
